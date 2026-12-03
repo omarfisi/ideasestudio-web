@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useRef, useState } from "react";
-import { Link } from "react-router-dom";
+import { Link, useLocation } from "react-router-dom";
 import { ArrowRight, Check, ChevronDown, ChevronUp, Copy, MessageCircle, Send, User, X } from "lucide-react";
 import {
   forgetVisitor,
@@ -809,6 +809,9 @@ function CopyButton({ text }) {
 }
 
 export default function PublicChatWidget() {
+  const { pathname } = useLocation();
+  const normalizedPathname = pathname.replace(/\/+$/, "") || "/";
+  const launcherHiddenOnLegalPage = ["/privacy-policy", "/terms", "/data-deletion"].includes(normalizedPathname);
   const [isOpen, setIsOpen] = useState(false);
   // "prechat" pide nombre/email/consentimiento antes de poder chatear;
   // "chat" es la conversación en sí. Si ya existe una sesión en
@@ -2434,6 +2437,7 @@ export default function PublicChatWidget() {
 
   return (
     <div ref={wrapperRef} className={`public-chat-widget${isOpen ? " public-chat-widget--open" : ""}${assistantIdentityResolved ? "" : " public-chat-widget--identity-pending"}${launcherPresentationReady ? "" : " public-chat-widget--launcher-pending"}`}>
+      {(!launcherHiddenOnLegalPage || isOpen) && (
       <div className="public-chat-widget__launcher-composition">
         {launcherPresentationReady && !isOpen && isAiraResponder && (
           <div
@@ -2500,6 +2504,7 @@ export default function PublicChatWidget() {
           )}
         </button>
       </div>
+      )}
 
       {isOpen && (
         <div
