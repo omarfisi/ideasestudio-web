@@ -9,7 +9,7 @@ const PUBLIC_ORIGIN = "https://www.ideasestudio.com";
 const LEGAL_PAGES = {
   privacy: {
     canonicalPath: "privacy-policy",
-    effectiveDate: "Pendiente de publicación",
+    effectiveDate: "3 de diciembre de 2026",
     title: "Política de Privacidad",
     description: "Cómo Ideas Estudio recopila, utiliza y protege la información compartida a través de su sitio web público.",
     eyebrow: "Transparencia",
