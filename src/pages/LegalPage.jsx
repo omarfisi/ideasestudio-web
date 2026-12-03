@@ -9,6 +9,7 @@ const PUBLIC_ORIGIN = "https://www.ideasestudio.com";
 const LEGAL_PAGES = {
   privacy: {
     canonicalPath: "privacy-policy",
+    effectiveDate: "Pendiente de publicación",
     title: "Política de Privacidad",
     description: "Cómo Ideas Estudio recopila, utiliza y protege la información compartida a través de su sitio web público.",
     eyebrow: "Transparencia",
@@ -29,11 +30,11 @@ const LEGAL_PAGES = {
         "Puedes desconectar la integración o solicitar la eliminación de los datos asociados comunicándote con nosotros mediante el canal indicado a continuación.",
       ]],
       ["Datos de LinkedIn (integración pendiente)", [
-        "Estado actual: Ideas Estudio envió durante W26F, el 2 de diciembre de 2026, una solicitud de acceso Development Tier a LinkedIn Community Management API antes de completar esta actualización de privacidad. La solicitud continúa pendiente de aprobación. No hay una conexión OAuth activa, no se han obtenido ni almacenado datos mediante esa API y no se han creado ni almacenado credenciales o tokens de acceso de LinkedIn. La solicitud no equivale a aprobación ni a una integración operativa.",
-        "Si LinkedIn aprueba la solicitud y la integración se implementa, el propósito previsto es consultar, leer y analizar las estadísticas empresariales de la página de LinkedIn de Ideas Estudio y de sus publicaciones, para elaborar informes internos de rendimiento. El único caso de uso solicitado es Page analytics y el acceso se limitaría a los campos que LinkedIn autorice para ese caso. No se solicita gestión de páginas, gestión de perfiles personales ni Employee advocacy; la integración no se utilizará para publicar, editar, eliminar, moderar o responder contenido.",
-        "Los datos que podrían recibirse dependerán de los permisos y campos aprobados por LinkedIn y podrán incluir métricas de rendimiento de la página, engagement de sus publicaciones y estadísticas de seguidores. El alcance exacto de los campos se confirmará antes de activar la conexión. No se usarán datos de LinkedIn para crear perfiles de personas, enriquecer registros del CRM, publicidad, prospección, venta o usos distintos de los informes autorizados.",
-        "Actualmente no hay credenciales ni datos de LinkedIn bajo nuestra custodia. La integración no tiene una implementación operativa de custodia o almacenamiento de credenciales. Antes de habilitarla se documentarán y comprobarán los controles que realmente se implementen; esta política no afirma medidas técnicas que todavía no estén verificadas.",
-        "Hoy no conservamos datos de LinkedIn obtenidos mediante la API. Si se habilita la integración, el almacenamiento de cada campo quedará sujeto al límite aplicable más estricto de LinkedIn. Sus reglas permiten hasta un año para ciertos datos de administración y reportes de páginas; los datos de actividad social de miembros tienen un máximo de 48 horas, y el perfil de otros miembros no puede almacenarse y solo puede guardarse en caché por 24 horas. Estos son máximos permitidos, no períodos que prometamos agotar. LinkedIn también exige eliminar permanentemente los datos de marketing almacenados dentro de diez días o menos tras una solicitud del titular de la cuenta, y algunas categorías pueden exigir una eliminación anterior. Hoy no hay datos LinkedIn que conservar o eliminar. Las solicitudes se atenderán conforme a las reglas de LinkedIn y las obligaciones legales compatibles.",
+        "La solicitud de Ideas Estudio para el acceso Development Tier a LinkedIn Community Management API está pendiente de aprobación. No hay tokens OAuth de LinkedIn activos ni una conexión operativa entre LinkedIn y Hermes. No se ha completado una conexión OAuth y no se han obtenido ni almacenado datos mediante esa API. La solicitud no equivale a aprobación ni a una integración operativa.",
+        "Si LinkedIn aprueba la solicitud y la integración se implementa, el único propósito previsto es consultar y analizar, en modo de solo lectura, estadísticas empresariales de la página de LinkedIn de Ideas Estudio y el rendimiento agregado de sus publicaciones para informes internos. El único caso de uso solicitado es Page analytics. No se habilitará publicación, edición, moderación, respuesta a comentarios o mensajes, administración de perfiles personales ni Employee advocacy.",
+        "Las categorías previstas se limitan a métricas de analítica de página, como rendimiento de publicaciones, engagement agregado y estadísticas de seguidores, únicamente en los campos que LinkedIn autorice. No se prevé obtener perfiles individuales, mensajes ni datos de otras páginas. Si los campos disponibles incluyen información individual no prevista o amplían este alcance, no se procesará ni se activará esa función hasta reevaluar permisos y actualizar esta política.",
+        "Actualmente no existe una implementación operativa de custodia o almacenamiento de credenciales de LinkedIn, ni datos obtenidos mediante la API. Antes de habilitar la conexión se documentarán y comprobarán los controles de custodia que realmente estén implementados; esta política no afirma medidas técnicas que todavía no estén verificadas.",
+        "Hoy no conservamos datos de LinkedIn obtenidos mediante la API. Si se habilita la integración, solo se conservarán los datos permitidos para Page analytics, durante el tiempo necesario y sin exceder el límite aplicable de LinkedIn. Sus reglas permiten hasta un año para ciertos datos de administración y reportes de páginas; ese es un máximo, no un período que prometamos agotar. LinkedIn exige eliminar permanentemente los datos de marketing almacenados dentro de diez días o menos tras una solicitud del titular de la cuenta; aplicaremos cualquier plazo más corto que corresponda al campo autorizado. Hoy no hay datos LinkedIn que conservar o eliminar.",
         `No existe una autorización de LinkedIn activa que revocar. Si en el futuro se conecta la aplicación, podrás pedir la revocación de la conexión y la eliminación de los datos asociados mediante el correo empresarial ${SITE_CONTACT.email}; también podrás utilizar los controles de autorización que LinkedIn disponga para esa aplicación. Puedes solicitar acceso, corrección o eliminación conforme a la sección Conservación y solicitudes. Podremos pedir información razonable para verificar la solicitud.`,
         "Cualquier uso futuro de Community Management API se limitará a la aprobación y al caso de uso concedidos por LinkedIn y se realizará de acuerdo con sus condiciones, documentación, restricciones de datos y requisitos de almacenamiento y eliminación. Si cambian los permisos, los datos tratados o la funcionalidad, revisaremos esta política antes de ampliar el uso.",
       ]],
@@ -49,6 +50,7 @@ const LEGAL_PAGES = {
   },
   terms: {
     canonicalPath: "terms",
+    effectiveDate: "20 de agosto de 2026",
     title: "Términos y Condiciones",
     description: "Condiciones generales para utilizar el sitio web público y contratar los servicios de Ideas Estudio.",
     eyebrow: "Condiciones de uso",
@@ -76,6 +78,7 @@ const LEGAL_PAGES = {
   },
   deletion: {
     canonicalPath: "data-deletion",
+    effectiveDate: "20 de agosto de 2026",
     title: "Eliminación de Datos",
     description: "Solicita la eliminación de información personal o de la conexión de Meta asociada con Ideas Estudio.",
     eyebrow: "Tus datos",
@@ -121,7 +124,7 @@ export default function LegalPage() {
             <span className="eyebrow">{page.eyebrow}</span>
             <h1 className="page-title">{page.title}</h1>
             <p className="page-subtitle">{page.intro}</p>
-            <p className="legal-page__updated">Responsable del tratamiento: {CONTROLLER_NAME} · Fecha de vigencia: 20 de agosto de 2026</p>
+            <p className="legal-page__updated">Responsable del tratamiento: {CONTROLLER_NAME} · Fecha de vigencia: {page.effectiveDate}</p>
           </div>
         </section>
 
