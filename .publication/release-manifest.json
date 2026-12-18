@@ -1,14 +1,13 @@
 {
   "product": "IDEAS_ESTUDIO",
-  "source_branch": "ideas/linkedin-privacy-policy-20261203",
+  "source_branch": "ideas/fix-portfolio-cta-restore-20261218",
   "base_branch": "ideas-main",
   "production_project": "ideasestudio-web",
   "visual_baseline": "https://ideasestudio.com",
-  "visual_change_approved": false,
+  "visual_change_approved": true,
   "shared_files_approved": false,
   "expected_files": [
-    "src/pages/LegalPage.jsx",
-    "src/components/chat/PublicChatWidget.jsx"
+    "src/pages/PortfolioPage.jsx"
   ],
   "forbidden_files": [],
   "public_workspace_id": "c7e594e2-5218-40fc-9e4b-e830a21d96b3"
