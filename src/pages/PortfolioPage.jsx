@@ -1270,7 +1270,7 @@ export default function PortfolioPage() {
                 eyebrow="Portafolio / Ideas Estudio"
                 title={<><span style={{ color: "#ffffff" }}>Si esto te gustó, podemos crear algo igual o mejor para tu </span><span style={{ color: "#f2cc3d" }}>negocio</span><span style={{ color: "#ffffff" }}>.</span></>}
                 description="Cuéntanos lo que tienes en mente y te ayudamos a desarrollar una propuesta visual más clara, profesional y estratégica."
-                imageSrc="https://images.unsplash.com/photo-1515378791036-0648a3ef77b2?auto=format&fit=crop&w=900&q=80"
+                imageSrc="https://aijczfwbnmumcvygqxkv.supabase.co/storage/v1/object/public/blog-images/forms/b107e661a15c4877a0ee82351c34d789.webp"
                 imageAlt="Portafolio Ideas Estudio"
                 buttonLabel="Quiero algo así"
                 successMessage="Perfecto. Hemos recibido tu información y te contactaremos pronto."
